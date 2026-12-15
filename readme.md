@@ -82,11 +82,13 @@ LongiSeg is the common framework behind our longitudinal segmentation work, and 
 Please cite the following works when using LongiSeg in your research:  
 
 ```bibtex
-@article{kirchhoff2026exploiting,
+@inproceedings{kirchhoff2026exploiting,
   title={Exploiting Longitudinal Context in Clinician-Verified Interactive Lesion Tracking},
   author={Kirchhoff, Yannick and Rokuss, Maximilian and Mertens, Daniel Philipp and F{\"u}ller, David and Hamm, Benjamin and Schreyer, Andreas and Ritter, Oliver and Maier-Hein, Klaus},
-  journal={arXiv preprint arXiv:2605.23118},
-  year={2026}
+  booktitle={International Conference on Medical Image Computing and Computer-Assisted Intervention},
+  pages={259--269},
+  year={2026},
+  organization={Springer}
 }
 @inproceedings{rokuss2024longitudinal,
   title={Longitudinal segmentation of MS lesions via temporal Difference Weighting},
